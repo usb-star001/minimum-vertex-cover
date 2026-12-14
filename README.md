@@ -1,5 +1,8 @@
 # Minimum Vertex Cover: Fast Exact Graph Kernel
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/usb-star001/minimum-vertex-cover/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/usb-star001/minimum-vertex-cover/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
 [![License](https://img.shields.io/github/license/usb-star001/minimum-vertex-cover)](https://github.com/usb-star001/minimum-vertex-cover/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/usb-star001/minimum-vertex-cover)](https://github.com/usb-star001/minimum-vertex-cover/commits/main)
 [![Top language](https://img.shields.io/github/languages/top/usb-star001/minimum-vertex-cover)](https://github.com/usb-star001/minimum-vertex-cover)
